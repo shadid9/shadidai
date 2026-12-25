@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111126">
+  <title>ShadidAI — Unlock AI Links</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0b18; --panel:#15152a; --muted:#a6a6c0; --purple:#7865ff; --line:#292944; }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:#f7f7ff; background:radial-gradient(ellipse at top,#24204d 0,#101024 42%,#090912 100%); }
+    .wrap { width:min(100%,520px); }
+    header { display:flex; align-items:center; gap:12px; margin-bottom:30px; }
+    .logo { width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+      background:linear-gradient(135deg,#927fff,#5543dc);font-weight:900;font-size:20px; }
+    .brand { font-size:22px;font-weight:800;letter-spacing:-.5px }
+    .brand span { color:#9d91ff }
+    .card { background:rgba(21,21,42,.94); border:1px solid var(--line); border-radius:24px;
+      padding:28px; box-shadow:0 24px 80px #0007; }
+    .eyebrow { color:#a99fff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800 }
+    h1 { margin:10px 0 8px;font-size:32px;line-height:1.12;letter-spacing:-1px }
+    .sub { margin:0 0 24px;color:var(--muted);line-height:1.6;font-size:14px }
+    .step { border:1px solid var(--line);background:#101022;border-radius:17px;padding:18px;margin-top:14px }
+    .stephead { display:flex;align-items:center;justify-content:space-between;margin-bottom:12px }
+    .stepname { font-size:15px;font-weight:750 }
+    .number { color:#aaa2ff;font-size:12px;font-weight:800 }
+    .follow { display:flex;align-items:center;justify-content:space-between;gap:12px }
+    .handle { color:#c7c2ff;font-weight:700 }
+    a.btn,button.btn { border:0;border-radius:12px;padding:13px 17px;font-weight:800;font-size:14px;
+      text-decoration:none;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:8px; }
+    .primary { background:linear-gradient(135deg,#8978ff,#5b49e8);color:white }
+    .secondary { background:#272744;color:#fff;width:100%;margin-top:12px }
+    .secondary:disabled { opacity:.45;cursor:not-allowed }
+    .links { display:none; margin-top:16px; }
+    .links.show { display:block }
+    .ai-link { display:flex;align-items:center;gap:13px;padding:15px;border:1px solid var(--line);
+      background:#101022;border-radius:14px;text-decoration:none;color:white;margin-top:10px; }
+    .ai-icon { width:38px;height:38px;border-radius:12px;background:#252544;display:grid;place-items:center;font-weight:900 }
+    .ai-title { font-weight:800 }
+    .ai-desc { color:var(--muted);font-size:12px;margin-top:3px }
+    .arrow { margin-left:auto;color:#aaa2ff;font-size:20px }
+    .note { color:#8989a6;font-size:11px;line-height:1.5;margin:18px 2px 0 }
+    .status { color:#bdb7ff;font-size:12px;margin-top:10px;min-height:18px }
+    footer { text-align:center;color:#777792;font-size:11px;margin-top:18px }
+    @media(max-width:440px){.card{padding:21px}h1{font-size:28px}.follow{align-items:flex-start;flex-direction:column}.follow .btn{width:100%}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">S</div>
+      <div class="brand">Shadid<span>AI</span></div>
+    </header>
+    <section class="card">
+      <div class="eyebrow">Your AI link hub</div>
+      <h1>Unlock your AI links</h1>
+      <p class="sub">Complete the simple step below to reveal the official ChatGPT and Claude websites.</p>
+
+      <div class="step">
+        <div class="stephead">
+          <div class="stepname">Follow on X</div>
+          <div class="number">STEP 01</div>
+        </div>
+        <div class="follow">
+          <div>
+            <div class="handle">@Shadid_Web3</div>
+            <div class="ai-desc">Visit my X profile</div>
+          </div>
+          <a class="btn primary" href="https://x.com/Shadid_Web3" target="_blank" rel="noopener noreferrer">Follow on X ↗</a>
+        </div>
+        <button class="btn secondary" id="continueBtn" type="button">Continue</button>
+        <div class="status" id="status" aria-live="polite"></div>
+      </div>
+
+      <div class="links" id="links">
+        <div class="stephead" style="margin:18px 2px 8px">
+          <div class="stepname">Your links are unlocked</div>
+          <div class="number">UNLOCKED ✓</div>
+        </div>
+        <a class="ai-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
+          <div class="ai-icon">✳</div>
+          <div><div class="ai-title">ChatGPT</div><div class="ai-desc">Official ChatGPT website</div></div>
+          <div class="arrow">↗</div>
+        </a>
+        <a class="ai-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">
+          <div class="ai-icon">✦</div>
+          <div><div class="ai-title">Claude</div><div class="ai-desc">Official Claude website</div></div>
+          <div class="arrow">↗</div>
+        </a>
+      </div>
+
+      <p class="note">Note: The Follow button opens the X profile, but this demo does not verify whether someone actually followed the account. ChatGPT and Claude links lead to their official websites; they do not provide paid subscriptions.</p>
+    </section>
+    <footer>© <span id="year"></span> ShadidAI</footer>
+  </main>
+  <script>
+    const continueBtn = document.getElementById('continueBtn');
+    const links = document.getElementById('links');
+    const status = document.getElementById('status');
+    continueBtn.addEventListener('click', () => {
+      links.classList.add('show');
+      status.textContent = 'Links unlocked successfully.';
+      continueBtn.textContent = 'Unlocked ✓';
+      continueBtn.disabled = true;
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
