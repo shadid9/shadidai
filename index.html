@@ -1,1 +1,256 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111126">
+<title>ShadidAI - Unlock AI Offers</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;padding:24px;
+display:grid;place-items:center;
+font-family:Arial,sans-serif;color:#fff;
+background:radial-gradient(ellipse at top,#28214f,#111126 55%,#090912);
+}
+.wrap{width:min(100%,540px)}
+header{display:flex;align-items:center;gap:12px;margin-bottom:25px}
+.logo{
+width:46px;height:46px;border-radius:14px;
+display:grid;place-items:center;
+background:linear-gradient(135deg,#927fff,#5543dc);
+font-size:22px;font-weight:bold
+}
+.brand{font-size:23px;font-weight:850}
+.brand span{color:#a69aff}
+.card{
+background:#15152a;border:1px solid #2b2a49;
+border-radius:24px;padding:25px;
+box-shadow:0 24px 80px #0007
+}
+.eyebrow{color:#aaa0ff;font-size:11px;letter-spacing:2px}
+h1{font-size:31px;margin:12px 0}
+.sub{color:#aaa9c2;line-height:1.6;font-size:14px}
+.step{
+background:#101022;border:1px solid #2b2a49;
+border-radius:16px;padding:17px;margin-top:15px
+}
+.stephead{
+display:flex;justify-content:space-between;
+gap:10px;margin-bottom:13px
+}
+.stepname{font-weight:bold}
+.number{color:#aaa2ff;font-size:11px}
+.field{
+width:100%;padding:14px;border-radius:12px;
+background:#090914;border:1px solid #393858;
+color:white;font-size:13px
+}
+.hint{color:#85849f;font-size:11px;line-height:1.5}
+.follow{
+display:flex;justify-content:space-between;
+align-items:center;gap:12px
+}
+.handle{color:#c7c2ff;font-weight:bold}
+.btn{
+border:0;border-radius:12px;padding:13px 17px;
+font-weight:bold;text-decoration:none;cursor:pointer;
+display:inline-flex;justify-content:center;align-items:center
+}
+.primary{background:#6955ef;color:white}
+.secondary{
+background:#292846;color:white;width:100%;
+margin-top:13px
+}
+button:disabled{opacity:.4;cursor:not-allowed}
+.status{color:#bdb7ff;font-size:12px;margin-top:12px}
+.links{display:none;margin-top:18px}
+.links.show{display:block}
+.offer{
+display:flex;align-items:center;gap:12px;
+padding:15px;border:1px solid #2b2a49;
+background:#101022;border-radius:14px;
+text-decoration:none;color:white;margin-top:10px
+}
+.offer-icon{
+width:40px;height:40px;border-radius:12px;
+background:#272644;display:grid;place-items:center;
+font-size:20px;flex:none
+}
+.offer-title{font-weight:bold}
+.offer-desc{
+color:#aaa9c2;font-size:11px;line-height:1.5;margin-top:5px
+}
+.apply{margin-left:auto;color:#b5aaff;font-size:12px}
+.notice{color:#9998b2;font-size:11px;line-height:1.6;margin-top:18px}
+footer{text-align:center;color:#777792;font-size:11px;margin-top:18px}
+@media(max-width:440px){
+.card{padding:20px}
+.follow{align-items:stretch;flex-direction:column}
+.follow .btn{width:100%}
+}
+</style>
+</head>
+
+<body>
+<main class="wrap">
+
+<header>
+<div class="logo">S</div>
+<div class="brand">Shadid<span>AI</span></div>
+</header>
+
+<section class="card">
+
+<div class="eyebrow">STUDENT AI OFFER LINKS</div>
+<h1>Unlock your AI offers</h1>
+
+<p class="sub">
+Complete the simple steps below to reveal the official
+Gemini and Claude links.
+</p>
+
+<div class="step">
+<div class="stephead">
+<div class="stepname">Paste your X post link</div>
+<div class="number">STEP 01</div>
+</div>
+
+<input class="field" id="postLink" type="url"
+placeholder="https://x.com/yourusername/status/...">
+
+<p class="hint">
+Paste the link to your X post here.
+The post is not independently verified.
+</p>
+</div>
+
+<div class="step">
+<div class="stephead">
+<div class="stepname">Follow me on X</div>
+<div class="number">STEP 02</div>
+</div>
+
+<div class="follow">
+<div>
+<div class="handle">@Shadid_Web3</div>
+<div class="hint">Follow my X profile to continue.</div>
+</div>
+
+<a class="btn primary" id="followBtn"
+href="https://x.com/Shadid_Web3"
+target="_blank" rel="noopener noreferrer">
+Follow on X ↗
+</a>
+</div>
+
+<button class="btn secondary" id="continueBtn" disabled>
+Continue to unlock
+</button>
+
+<div class="status" id="status">
+Paste your post link and click Follow on X to continue.
+</div>
+</div>
+
+<section class="links" id="links">
+
+<div class="stephead" style="margin-top:20px">
+<div class="stepname">Your offer links are unlocked</div>
+<div class="number">UNLOCKED ✓</div>
+</div>
+
+<a class="offer"
+href="https://one.google.com/ai-student?pli=1&g1_landing_page=75"
+target="_blank" rel="noopener noreferrer">
+
+<div class="offer-icon">✦</div>
+<div>
+<div class="offer-title">Google Gemini Student Offer</div>
+<div class="offer-desc">
+Check the official 12-month student offer and eligibility.
+</div>
+</div>
+<div class="apply">Apply now ↗</div>
+</a>
+
+<a class="offer"
+href="https://claude.com/contact-sales/claude-for-oss"
+target="_blank" rel="noopener noreferrer">
+
+<div class="offer-icon">✳</div>
+<div>
+<div class="offer-title">Claude for Open Source</div>
+<div class="offer-desc">
+Official Claude for Open Source contact page.
+Not a guaranteed Claude Pro student offer.
+</div>
+</div>
+<div class="apply">Visit ↗</div>
+</a>
+
+</section>
+
+<p class="notice">
+<strong>Important:</strong>
+This website does not verify X follows or posts.
+Clicking Follow only opens the X profile.
+Google and Claude offers have their own eligibility
+requirements. Check the official websites for details.
+</p>
+
+</section>
+
+<footer>
+© <span id="year"></span> ShadidAI · Independent link page.
+</footer>
+
+</main>
+
+<script>
+const postLink=document.getElementById('postLink');
+const followBtn=document.getElementById('followBtn');
+const continueBtn=document.getElementById('continueBtn');
+const status=document.getElementById('status');
+const links=document.getElementById('links');
+
+let followClicked=false;
+
+function updateReady(){
+const hasPost=postLink.value.trim().length>0;
+
+continueBtn.disabled=!(hasPost && followClicked);
+
+if(!hasPost){
+status.textContent='Paste your post link first.';
+}else if(!followClicked){
+status.textContent='Now click Follow on X.';
+}else{
+status.textContent='Ready! Click Continue to unlock.';
+}
+}
+
+postLink.addEventListener('input',updateReady);
+
+followBtn.addEventListener('click',()=>{
+followClicked=true;
+setTimeout(updateReady,0);
+});
+
+continueBtn.addEventListener('click',()=>{
+links.classList.add('show');
+status.textContent='Your offer links are unlocked!';
+continueBtn.textContent='Unlocked ✓';
+continueBtn.disabled=true;
+links.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+
+document.getElementById('year').textContent=
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
